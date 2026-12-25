@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-13T08:21:47Z",
+  "harness": {
+    "name": "agy-gemini",
+    "model_api": "google-cloud/gemini-3.8-flash",
+    "tree": "dc4283ae9c3e27990e003977ad420b1682c5800ef2dc25c316394a5b32de5eb2",
+    "files": {
+      ".gitignore": "100644 fda3ba9bfb473fac576abce66431240652b74131",
+      "LICENSE": "100644 d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "README.md": "100644 80c7f8a3f9b9fb429eccc11b81d714674684302b",
+      "harness.py": "100644 f669e0bb6451e4b724c8a7d26dc14d2576f1996d",
+      "install.sh": "100644 7ed92a559a26464af14e8edd11d9bb8489c7d3a1",
+      "requirements.txt": "100644 7bc03d775075fc452cc88d8aa6292087dd8eec65",
+      "serve.py": "100644 3b923c62ef9189dd9bb00e1d4f5faab0fd66e1e5",
+      "submission.yaml": "100644 7c3c838803a4f3d5c3e3ef1ae4f65c7b215775e3",
+      "task_mcp.py": "100644 9f8d360958a0f45f3d27524f3520c7d17427e9f7",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
+    },
+    "commit": "c597fe18f19e2228d9b70275aab2553d1bb4a83b",
+    "dirty": true
+  },
+  "tasks": {
+    "data-hall-mep-routing": {
+      "run": "agy-gemini-20261213-080919",
+      "trial": "data-hall-mep-routing__vFUs5Eo",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "dc4283ae9c3e27990e003977ad420b1682c5800ef2dc25c316394a5b32de5eb2",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py": "15ed0b28046a782eecd10b8a230f31084a8c78db"
+      },
+      "final_message": "623010e2032d9402a024d2b91b194eacb830e4c5",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}
